@@ -1,0 +1,30 @@
+site_name: 小小栖息地项目知识库
+site_description: 小小栖息地游戏设计、开发、美术和数据资料
+docs_dir: kb
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+nav:
+  - 项目首页: index.md
+  - 项目规则: 01-项目规则/项目规则.md
+  - 设计策划案:
+      - 设计总览: 02-设计策划案/设计策划案.md
+      - 竞品与核心体验规划: 02-设计策划案/竞品调研与核心体验规划_v0.1.md
+      - 世界观与居民概念: 02-设计策划案/世界观与居民概念_v0.1.md
+  - 美术资产: 03-美术资产/美术资产列表.md
+  - 竞品资料: 04-竞品资料/竞品参考资料.md
+  - 立项与里程碑:
+      - 里程碑: 05-立项与里程碑/立项与里程碑.md
+      - 决策记录: 05-立项与里程碑/项目决策记录.md
+  - 数据表: 06-数据表/数据表说明.md
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
